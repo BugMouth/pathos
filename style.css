@@ -756,6 +756,12 @@ nav a {
         padding: 0 20px 20px 20px;
     }
 
+    .passo_numero {
+        width: 36px;
+        height: 36px;
+        flex-shrink: 0;
+    }
+
 
 
 
