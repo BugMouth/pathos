@@ -741,12 +741,22 @@ nav a {
 
     .tutorial_voltar {
         margin-left: -20px;
-}
+    }
+
+    .tutorial_pagina {
+        padding: 40px 16px 140px;
+    }
+
+    .passo summary {
+        padding: 18px 20px;
+        gap: 12px;
+    }
+
+    .passo p {
+        padding: 0 20px 20px 20px;
+    }
+
+
 
 
 }
-
-
-
-
-
