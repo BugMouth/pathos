@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pathos</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <section class="secao_gradiente">
+
+        <header>
+
+            <nav class="nav_margin">
+
+                <a class="nome_site" href="index.html">PATHOS</a>
+                <a class="nav_a"     href="#tutoriais">Tutoriais</a>
+                <a class="nav_a"     href="#contato">Contato</a>
+                <a class="nav_a"     href="#sobre">Sobre</a>
+
+            </nav>
+        </header>
+
+        <main style="margin-top: 85px;">
+            <p class="enorme">Tecnologia fácil</p>
+            <p class="enorme" style="background: linear-gradient(to right, #9468E8, #575AE4); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">Para seu dia a dia. <span style="color: #FFC0FF;">✦</span></p>
+            <p style="font-size: 30px; color: rgb(56, 56, 56);">Chega de quebrar a cabeça</p>
+            <p style="color: #79768E; font-size: 18px;">Um lugar simples com explicações facéis e tutoriais passo a passo para você mexer no que desejar.</p>
+        </main>
+
+        <div class="doisbotoes">
+            <a href="como-usar-o-site.html" class="botao1">COMEÇAR</a>
+            <a href="#tutoriais"            class="botao2">SAIBA MAIS</a>
+        </div>
+
+        <a href="#tutoriais" class="botaotutorial">
+            <span class="botaotutorial_texto">TUTORIAIS</span>
+            <span class="botaotutorial_linha">────────────</span>
+        </a>
+
+    </section>
+
+    <hr class="linha_divisoria">
+
+    <section id="tutoriais" class="secao_tutoriais">
+
+        <div class="tutoriais_topo">
+            <span class="tutoriais_tag">TUTORIAIS</span>
+            <h2 class="tutoriais_titulo">Escolha por onde começar</h2>
+        </div>
+
+        <div class="tutoriais_grid">
+
+            <a href="como-usar-o-site.html" class="card_tutorial card_destaque">
+                <span class="card_etiqueta">COMECE AQUI</span>
+                <h3 class="card_titulo">Como usar este site</h3>
+                <p class="card_texto">Aprenda a rolar a página, usar o menu e clicar nos botões.</p>
+            <span class="card_seta">&gt;</span>
+            </a>
+
+
+            <a href="whatsapp.html" class="card_tutorial">
+                <h3 class="card_titulo">WhatsApp</h3>
+                <p class="card_texto">Aprenda a enviar mensagens, fotos e fazer chamadas de vídeo.</p>
+                <span class="card_seta">&gt;</span>
+            </a>
+
+
+            <a href="govbr.html" class="card_tutorial">
+                <h3 class="card_titulo">Gov.br</h3>
+                <p class="card_texto">Crie sua conta e acesse serviços do governo pelo celular.</p>
+                <span class="card_seta">&gt;</span>
+            </a>
+
+        </div>
+        
+    </section>
+
+    <hr class="linha_divisoria">
+    
+    <section id="sobre" class="secao_sobre">
+
+        <div class="about_topo">
+            <h2 class="about_titulo">Sobre o<br>Pathos</h2>
+            <p class="about_subtitulo">Acessível para quem mais precisa.</p>
+        </div>
+
+        <div class="about_blocos">
+            <h3 class="about_bloco_titulo">Tecnologia ao alcance de todos</h3>
+            <p class="about_bloco_texto">Este site nasceu da vontade de tornar a tecnologia mais acessível para quem sente dificuldade no dia a dia digital.<br><br>
+                                        Criado por Cauã Machado como parte de um projeto de inclusão digital, o Pathos reúne tutoriais simples e diretos sobre os aplicativos mais usados — WhatsApp, Gov.br e mais em breve.<br><br>
+                                        O objetivo é simples: que qualquer pessoa, independente da idade ou experiência, consiga usar o celular com mais confiança e autonomia.</p>                 
+        </div>
+        
+    </section>
+
+    <hr class="linha_divisoria">
+
+    <section id="contato" class="secao_contato">
+
+        <div class="contato_texto">
+            <span class="contato_tag">CONTATO</span>
+            <h2 class="contato_titulo">Fale conosco</h2>
+            <p class="contato_descricao">Tem alguma dúvida, sugestão ou quer indicar um tutorial? Escreva para a gente e retornaremos por e&#8209;mail.</p>
+        </div>
+
+        <div class="contato_formulario">
+            <form action="https://formspree.io/f/mgaawbyk" method="POST">
+                
+                <div class="formulario_doubleline">
+
+                    <div class="formulario_grupo">
+                        <label for="nome">NOME COMPLETO</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome aqui" required>
+                    </div>
+
+                    <div class="formulario_grupo">
+                        <label for="email">EMAIL</label>
+                        <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                    </div>
+
+                </div>
+
+                <div class="formulario_grupo">
+                    <label for="assunto">ASSUNTO</label>
+                    <input type="text" id="assunto" name="assunto" placeholder="Assunto da mensagem (opcional)">
+                </div>
+
+                <div class="formulario_grupo">
+                    <label for="mensagem">MENSAGEM</label>
+                    <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem aqui" rows="5"></textarea>
+                </div>
+
+                <button class="formulario_botao">ENVIAR</button>
+
+                    
+            </form>
+        </div>
+
+
+    </section>
+    
+</body>
+</html>

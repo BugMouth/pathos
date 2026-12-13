@@ -1,0 +1,752 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fdfdfd;
+    font-family: 'Poppins', sans-serif;
+    padding: 0px;
+    margin: 0px;
+    text-align: center;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    z-index: 2;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    opacity: 0.20;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    background-size: 200px 200px;
+}
+
+.secao_gradiente {
+    background: linear-gradient(to bottom, #d1cedf 0%, #fdfdfd 100%);
+    padding-bottom: 100px;
+    position: relative;
+}
+
+
+
+header, main, .doisbotoes {
+    position: relative;
+    z-index: 3;
+}
+
+.nome_site {
+    font-size: 16px;
+    font-weight: 700;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 3px;
+}
+
+.enorme {
+    font-size: 85px;
+    font-weight: 100;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.doisbotoes {
+    margin-top: 35px;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 70px;
+}
+
+.botao1 {
+    font-size: 14px;
+    font-weight: 600;
+    width: 160px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background-color: rgb(79, 0, 131);
+    border-radius: 35px;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: color 0.5s;
+}
+
+.botao2 {
+    font-size: 14px;
+    font-weight: 600;
+    width: 160px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    background-color: #f0f0f1;
+    border-radius: 35px;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: color 0.25s;
+}
+
+.botao1:hover {
+    color: black;
+}
+
+.botao2:hover {
+    color: rgb(79, 0, 131);
+}
+
+.botao1, .botao2 {
+    text-decoration: none;
+}
+
+.botaotutorial {
+    margin: 20px auto 0 auto;
+    width: 280px;
+    height: 120px;
+    display: flex;
+    position: relative;
+    z-index: 5;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+    align-items: center;
+    justify-content: center;
+    gap: 0px;
+    font-weight: 600;
+    background-color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0px 0px 150px 10px rgba(153, 107, 232, 0.795);
+}
+
+.botaotutorial_texto {
+    font-size: 22px;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 5px;
+}
+
+.botaotutorial_linha {
+    font-size: 12px;
+    color: #b3b1be;
+}
+
+.linha_divisoria {
+    border: none;
+    border-top: 1px solid #E4E2EE;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+.nav_margin {
+    padding-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+}
+
+.nav_a {
+    font-size: 12px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    color: #1A1B1F;
+}
+
+.nav_a:hover {
+    color: rgb(94, 83, 229);
+    transition: color 0.3s;
+}
+
+.secao_sobre {
+    padding: 150px 14%;
+    scroll-margin-top: 40px;
+    text-align: left;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15%;
+
+    position: relative;
+    z-index: 3;
+}
+
+.secao_contato {
+    padding: 150px 14%;
+    scroll-margin-top: 40px;
+    text-align: left;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15%;
+
+    position: relative;
+    z-index: 3;
+}
+
+
+
+
+
+/*  ————— Sobre ———————— */
+
+.about_topo {
+    flex: 1;
+    text-align: left;
+}
+
+.about_blocos {
+    flex: 1.5;
+    text-align: left;
+}
+
+.about_titulo {
+    font-size: 55px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.about_subtitulo {
+    font-size: 20px;
+    color: #79768E;
+    line-height: 1.5;
+}
+
+.about_bloco_titulo {
+    font-size: 28px;
+    font-weight: 600;
+    margin-top: 5px;
+    margin-bottom: 24px;
+    color: #1a1a1a;
+}
+
+.about_bloco_texto {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.8;
+}
+
+
+
+
+/*  ————— Contato ———————— */
+
+.contato_texto {
+    flex: 1;
+}
+
+.contato_tag, .tutoriais_tag {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    background: linear-gradient(to right, #D38BE9, #AB74E7);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+.contato_titulo {
+    font-size: 36px;
+    font-weight: 600;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+}
+
+.contato_descricao {
+    font-size: 16px;
+    color: #79768E;
+    line-height: 1.6;
+}
+
+
+
+
+.contato_formulario {
+    flex: 1.3;
+    background-color: #FBFBFE;
+    border: 1px solid #E4E2EE;
+    border-radius: 20px;
+    padding: 40px;
+    text-align: left;
+    position: relative;
+    z-index: 3;
+}
+
+.formulario_doubleline {
+    display: flex;
+    gap: 20px;
+}
+
+.formulario_grupo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.formulario_grupo label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #1a1b1f;
+    letter-spacing: 1px;
+}
+
+.formulario_grupo input, .formulario_grupo textarea {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    padding: 15px;
+    border: 1px solid #E4E2EE;
+    border-radius: 10px;
+    background-color: white;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.formulario_grupo input:focus, .formulario_grupo textarea:focus {
+    border-color: #9468E8;
+}
+
+.formulario_grupo textarea {
+    resize: none;
+}
+
+.formulario_botao {
+    display: flex;
+    width: 100%;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(79 0 131);
+    border-radius: 20px;
+    color: white;
+    position: relative;
+    z-index: 3;
+    border: none;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.formulario_botao:hover {
+    color: black;
+}
+
+
+/*  ————— Contato ———————— */
+
+.secao_tutoriais {
+    padding: 120px 23%;
+    scroll-margin-top: 40px;
+    position: relative;
+    z-index: 3;
+}
+
+.tutoriais_topo {
+    text-align: left;
+    margin-bottom: 40px;
+}
+
+.tutoriais_titulo {
+    font-size: 40px;
+    font-weight: 600;
+    margin: 10px 0 0 0;
+    color: #1a1a1a;
+}
+
+.tutoriais_grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    position: relative;
+    z-index: 3;
+}
+
+.card_tutorial {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
+    min-height: 260px;
+    padding: 32px 90px 32px 32px;
+    text-align: left;
+    text-decoration: none;
+    color: inherit;
+    background-color: #FBFBFE;
+    border: 1px solid #E4E2EE;
+    border-radius: 20px;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.card_tutorial:hover {
+    transform: translateY(-4px);
+    border-color: #9468E8;
+    box-shadow: 0 10px 40px rgba(153, 107, 232, 0.25);
+}
+
+.card_destaque {
+    grid-column: span 2;
+    min-height: 320px;
+}
+
+.card_etiqueta {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #9468E8;
+    margin-bottom: 10px;
+}
+
+.card_titulo {
+    font-size: 28px;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+    color: #1a1a1a;
+}
+
+.card_texto {
+    font-size: 16px;
+    color: #79768E;
+    line-height: 1.6;
+    margin: 0;
+    max-width: 420px;
+}
+
+.card_seta {
+    position: absolute;
+    right: 28px;
+    bottom: 28px;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: rgb(233, 233, 233);
+}
+
+
+
+
+
+/*  ————— Tutoriais ———————— */
+
+.tutorial_pagina {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 80px 20px;
+    text-align: left;
+}
+
+.passo {
+    background-color: #FBFBFE;
+    border: 1px solid #E4E2EE;
+    border-radius: 20px;
+    margin-bottom: 16px;
+    overflow: hidden;
+    transition: border-color 0.3s ease;
+    position: relative;
+    z-index: 3;
+}
+
+.passo[open] {
+    border-color: #9468E8;            /* destaca o passo aberto */
+}
+
+.passo summary {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 22px 28px;
+    font-size: 22px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;                   /* tira o triângulo padrão */
+}
+
+.passo summary::-webkit-details-marker {
+    display: none;                      /* o mesmo, para Chrome/Safari */
+}
+
+.passo summary::after {
+    content: "+";                       /* indicador de expandir */
+    margin-left: auto;
+    font-size: 28px;
+    color: #9468E8;
+    transition: transform 0.3s ease;    /* faz o giro do + ser suave */
+}
+
+.passo[open] summary::after {
+    transform: rotate(45deg);
+}
+
+.passo p {
+    padding: 0 28px 26px 88px;          /* alinha com o texto do título */
+    margin: 0;
+    font-size: 20px;
+    line-height: 1.7;
+    color: #444;
+}
+
+.passo_numero {
+    display: inline-flex;
+    width: 44px;
+    height: 44px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: rgb(79 0 131 );
+    color: white;
+    font-weight: 700;
+}
+
+.passo_imagem {
+    display: block;
+    width: calc(100% - 116px);
+    height: auto;
+    margin: 0 28px 26px 88px;
+    border-radius: 12px;
+    border: 1px solid #C0BECC;
+}
+
+.passo_imagem_larga {
+    width: 670px;
+    max-width: calc(100% - 116px);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.passo_imagem_media {
+    width: 440px;
+    max-width: calc(100% - 116px);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.passo_imagem_celular {
+    width: 240px;
+    max-width: calc(100% - 116px);
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.passo_comparacao {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0 28px 26px 88px;
+}
+
+.passo_comparacao .passo_imagem {
+    margin: 0;
+    width: 480px;
+    max-width: 100%;
+}
+
+.passo_comparacao .passo_imagem_celular {
+    width: 240px;
+    max-width: 100%;
+}
+
+.botao_proximo {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    box-shadow: 0 8px 24px rgb(79 0 131 / 0.35);
+
+    height: 55px;
+    padding: 0 40px;
+    border: none;
+    border-radius: 35px;
+    background-color: rgb(79 0 131);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.tutorial_voltar {
+    display: inline-block;
+    margin-bottom: 24px;
+    padding: 12px 14px;
+    border-radius: 5px;
+    background-color: transparent;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    color: rgb(79, 0, 131);
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-left: -80px;
+}
+
+.tutorial_voltar:hover {
+    background-color: #e2e2e2;
+}
+
+.tutorial_titulo {
+    font-size: 45px;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+    color: #1a1a1a;
+}
+
+.tutorial_intro {
+    font-size: 18px;
+    color: #555;
+    margin: 0 0 40px 0;    
+}
+
+.botao_concluir {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 55px;
+    padding: 0 40px;
+    margin: 8px 28px 26px 88px;
+    border-radius: 35px;
+    background-color: rgb(79 9 131);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.botao_concluir:hover,
+.botao_concluir:focus-visible {
+    background-color: #9468E8;
+    color: #1a1a1a;
+}
+
+
+
+/* ───────────── Responsividade ───────────── */
+
+@media (max-width: 768px) {
+
+    main {
+        padding: 0 20px;            /* Espaço nas laterais: sem isso o texto encosta na borda da tela */
+    }
+
+    .nav_margin {
+        gap: 20px;
+    }
+
+    .enorme {
+        font-size: 44px;
+    }
+
+    .doisbotoes {
+        flex-wrap: wrap;            /* Se os botões não couberem na mesma linha (telas bem pequenas), o segundo cai para baixo */
+        gap: 12px;                  /* Espaçamentro entre os botões; substitui as margens do computador */
+    }
+
+    .botao1,
+    .botao2 {
+        margin: 0;                  /* Zera as margens de 10px do PC, senão elas somam com o gap e o espaço fica grande demais */
+    }
+
+    .botaotutorial {
+        width: 240px;               /* Card um pouco menor para sobrar espaço nas laterais */
+        box-shadow: 0px 0px 80px 5px rgba(153, 107, 232, 0.795);    /* Brilho menor: 150px cobriria quase toda a tela do celular */
+    }
+
+
+    /* ───────────── Tutoriais ───────────── */
+
+    .secao_tutoriais {
+        padding: 80px 6%;           /* O padding {80px(é a vertical) e 6% (é a horizontal)} de 23% do PC espremeria o conteúdo; aqui ele ocupa quase a tela toda */
+    }
+
+    .tutoriais_titulo {
+        font-size: 32px;            /* Título menor para não quebrar em muitas linhas */
+    }
+
+    .tutoriais_grid {
+        grid-template-columns: 1fr; /* Uma coluna só: duas colunas ficariam estreitas demais no celular */
+    }
+
+    .card_destaque {
+        grid-column: auto;          /* Desfaz o "span 2": com uma coluna só, o destaque pediria uma coluna extra e quebraria o layout */
+        min-height: 240px;          /* Altura menor que a do PC (320px) */
+    }
+
+    .card_tutorial {
+        min-height: 240px;
+        padding: 24px 84px 24px 24px;   /* 84px à direita: reserva o espaço da bolinha da seta (44px + 28px de margem) para o texto não encostar nela */
+    }
+
+
+    /* ───────────── Sobre e contato ───────────── */
+    .secao_sobre,
+    .secao_contato {
+        flex-direction: column;     /* Empilha os blocos (texto em cima, conteúdo embaixo) em vez de lado a lado */
+        align-items: stretch;       /* Em coluna, o eixo cruzado vira a horizontal: stretch faz cada bloco ocupar a largura inteira */
+        gap: 32px;                  /* Espaço vertical entre os blocos empilhados */
+        padding: 80px 6%;           /* Reduz o padding lateral de 14% a 21% do PC */
+    }
+
+    .about_topo,
+    .about_blocos,
+    .contato_texto,
+    .contato_formulario {
+        flex: none;                 /* Os "flex: 1" do PC repartiam largura numa linha; em coluna usamos o tamanho natural de cada bloco */
+    }
+
+    .about_titulo {
+        font-size: 40px;
+    }
+
+    .about_bloco_titulo {
+        font-size: 24px;
+    }
+
+    .contato_titulo {
+        font-size: 30px;
+    }
+
+    .contato_formulario {
+        padding: 24px;              /* Menos espaço interno para os campos terem mais largura */
+    }
+
+    .formulario_doubleline {
+        flex-direction: column;     /* Nome e e-mail um embaixo do outro: lado a lado ficariam espremidos */
+        gap: 0;                     /* Cada campo já tem margin-bottom; com gap o espaço entre eles dobraria */
+    }
+
+    .tutorial_voltar {
+        margin-left: -20px;
+}
+
+
+}
+
+
+
+
+

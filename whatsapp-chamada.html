@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como iniciar uma chamada</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+
+        <nav class="nav_margin">
+
+            <a class="nome_site" href="index.html">PATHOS</a>
+            <a class="nav_a"     href="index.html#tutoriais">Tutoriais</a>
+            <a class="nav_a"     href="index.html#contato">Contato</a>
+            <a class="nav_a"     href="index.html#sobre">Sobre</a>
+
+        </nav>
+    </header>
+    
+    <section class="tutorial_pagina">
+
+        <a href="index.html#tutoriais" class="tutorial_voltar" >&lt; Voltar aos tutoriais</a>
+
+        <h1 class="tutorial_titulo">Iniciar chamadas no WhatsApp</h1>
+        <p class="tutorial_intro">Vamos por partes, um passo de cada vez.</p>
+
+        <div class="passos">
+
+            <details class="passo" open>
+                <summary>
+                    <span class="passo_numero">1</span>
+                    Abrir a conversa
+                </summary>
+                <p>Toque no ícone da pessoa que deseja conversar e ele irá abrir a conversa.</p>
+                <img src="img/c-whatsapp-ligacao01.png" alt="Tela inicial do celular com um círculo e uma seta apontando para o ícone do WhatsApp" class="passo_imagem passo_imagem_celular" width="1080" height="2340">
+            </details>
+
+            <details class="passo">
+                <summary>
+                    <span class="passo_numero">2</span>
+                    Escolher o tipo de chamada
+                </summary>
+                <p>Dentro da conversa há dois icones, um deles é chamada de video (icone de camera) e o outro de voz(icone de telefone).</p>
+                <img src="img/c-whatsapp-ligacao02.png" alt="Tela do WhatsApp com um círculo e seta apontando para o ícone verde de nova conversa." class="passo_imagem passo_imagem_celular" width="1080" height="2340">
+            </details>
+
+            <details class="passo">
+                <summary>
+                    <span class="passo_numero">3</span>
+                    Permitir o microfone (Se for pedido)
+                </summary>
+                <p>Se essa for sua primeira chamada, o WhatsApp pede permissão para usar o microfone. Toque em "Continuar", marcado na imagem.</p>
+                <img src="img/c-whatsapp-ligacao03.png" alt="Tela do WhatsApp com um círculo e seta apontando para o ícone verde de nova conversa." class="passo_imagem passo_imagem_celular" width="1080" height="2340">
+                <p>Caso nao apareça o aviso passe para o próximo passo.</p>
+            </details>
+
+            <details class="passo">
+                <summary>
+                    <span class="passo_numero">4</span>
+                    Conversar e encerrar
+                </summary>
+                <p>Enquanto a pessoa não atende, alguns botões ficam apagados. Quando ela atender, o tempo de chamada começa contar e os botões ficam mais visíveis.</p>
+                <div class="passo_comparacao">
+                    <img src="img/c-whatsapp-ligacao04.png" alt="Tela do WhatsApp com um círculo e seta apontando para o ícone verde de nova conversa." class="passo_imagem passo_imagem_celular" width="1080" height="2340">
+                    <img src="img/c-whatsapp-ligacao05.png" alt="Tela do WhatsApp com um círculo e seta apontando para o ícone verde de nova conversa." class="passo_imagem passo_imagem_celular" width="1080" height="2340">
+                </div>
+                <p>Veja o que cada botão faz:<br>
+                <strong>Alto-falante:</strong> faz a voz da pessoa sair mais alta, sem precisar encostar o celular no ouvido.<br>
+                <strong>Vídeo:</strong> liga a sua câmera, para a pessoa ver você.<br>
+                <strong>Silenciar:</strong> desliga o seu microfone, e a pessoa deixa de ouvir você. Toque de novo para voltar.<br>
+                <strong>Compartilhar:</strong> mostra a tela do seu celular para a outra pessoa. Use só com quem você confia.<br>
+                <strong>Encerrar:</strong> o botão vermelho desliga a chamada.</p>
+                <a href="index.html" class="botao_concluir">Concluir tutorial</a>
+            </details>
+
+        </div>
+
+        <button class="botao_proximo" id="botaoProximo">Próximo passo</button>
+
+    </section>
+
+</body>
+</html>

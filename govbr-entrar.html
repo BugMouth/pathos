@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrar na conta</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+
+        <nav class="nav_margin">
+
+            <a class="nome_site" href="index.html">PATHOS</a>
+            <a class="nav_a"     href="index.html#tutoriais">Tutoriais</a>
+            <a class="nav_a"     href="index.html#contato">Contato</a>
+            <a class="nav_a"     href="index.html#sobre">Sobre</a>
+
+        </nav>
+    </header>
+
+    <section class="tutorial_pagina">
+
+        <a href="index.html#tutoriais" class="tutorial_voltar" >&lt; Voltar aos tutoriais</a>
+
+        <h1 class="tutorial_titulo">Entrar no Gov.br</h1>
+        <p class="tutorial_intro">Vamos por partes, um passo de cada vez.</p>
+
+        <div class="passos">
+
+            <details class="passo" open>
+                <summary>
+                    <span class="passo_numero">1</span>
+                    Procurar o Gov.br
+                </summary>
+                <p>Abra o navegador do celular e pesquise "gov.br". Toque no primeiro resultado, marcado na imagem.</p>
+                <p><strong>Atenção: </strong>O endereço certo termina em gov.br. Desconfie de anúncios e de sites com outro final.</p>
+                <img src="img/e-govbr01.png" alt="Pesquisa do Google com a palavra gov.br e um contorno em volta do primeiro resultado, GOV.BR" class="passo_imagem passo_imagem_larga" width="670" height="360">
+            </details>
+
+            <details class="passo">
+                <summary>
+                    <span class="passo_numero">2</span>
+                    Responder o aviso de cookies
+                </summary>
+                <p>Quando o site abrir, uma faixa azul aparece no final da tela, perguntando sobre cookies.<br>Toque em um dos dois botões "Rejeitar cookies" ou "Aceitar cookies".</p>
+                <p><strong>Cookies: </strong>São pequenos arquivos que o site guarda no seu celular.</p>
+                <img src="img/e-govbr02.png" alt="Página inicial do gov.br com uma faixa azul sobre cookies no final da tela e os botões Rejeitar cookies e Aceitar cookies." class="passo_imagem passo_imagem_larga" width="880" height="590">
+                <p>Se preferir que o site guarde menos informações sobre você, toque em "Rejeitar cookies".<br>Se a faixa não aparecer vá para o próximo passo.</p>
+            </details>
+
+            <details class="passo">
+                <summary>
+                    <span class="passo_numero">3</span>
+                    Tocar em "Entrar"
+                </summary>
+                <p>No alto da tela, toque no botão azul "Entrar", marcado na imagem.</p>
+                <img src="img/e-govbr03.png" alt="Topo da página inicial do gov.br com um contorno vermelho em volta do botão azul Entrar, no canto direito" class="passo_imagem passo_imagem_larga" width="880" height="490">
+            </details>
+
+            <details class="passo">
+                <summary>
+                    <span class="passo_numero">4</span>
+                    Digitar o número do CPF
+                </summary>
+                <p>Na tela que abrir, toque no campo "CPF" e digite seu número. Depois, toque no botão azul "Continuar".</p>
+                <img src="img/e-govbr04.png" alt="Tela do gov.br pedindo número do CPF, com um contorno em volta do campo CPF e outro em volta do botão azul Continuar" class="passo_imagem passo_imagem_media" width="880" height="770">
+                <p><strong>Atenção:</strong> Digite o CPF só no endereço certo, que termina em gov.br</p>
+            </details>
+
+            <details class="passo">
+                <summary>
+                    <span class="passo_numero">5</span>
+                    Digitar a senha
+                </summary>
+                <p>Na tela seguinte, o site pede a sua senha. Toque no campo "Senha", digite a sua senha e toque no botão azul "Entrar".</p>
+                <img src="img/e-govbr05.png" alt="Tela do gov.br com o título Digite sua senha, o campo Senha e o botão azul Entrar, com contornos vermelhos" class="passo_imagem passo_imagem_media" width="880" height="1100">
+                <p>Esqueceu a senha? Toque em "Esqueci minha senha", logo abaixo do botão "Cancelar".</p>
+                <p><strong>Cuidado:</strong> o Gov.br nunca pede a sua senha por mensagem ou ligação. Se alguém pedir, é golpe.</p>
+            </details>
+
+            <details class="passo">
+                <summary>
+                    <span class="passo_numero">6</span>
+                    Autorizar o acesso
+                </summary>
+                <p>Depois de entrar, o Gov.br pode mostrar uma tela pedindo autorização para o portal usar alguns dados da sua conta, como nome, foto e e-mail. Para continuar, toque no botão azul "Autorizar".</p>
+                <img src="img/e-govbr06.png" alt="Tela do gov.br com o título Autorização para compartilhamento de dados pessoais, a lista de dados e os botões Negar e Autorizar, com um contorno vermelho em volta do botão Autorizar" class="passo_imagem passo_imagem_media" width="880" height="1140">
+                <p>Se essa tela não aparecer, o seu acesso já está pronto. A escolha de autorizar é sua: você pode tocar em "Negar" se não quiser compartilhar.</p>
+                <a href="index.html" class="botao_concluir">Concluir tutorial</a>
+            </details>
+
+        </div>
+
+        <button class="botao_proximo" id="botaoProximo">Próximo passo</button>
+
+    </section>
+    
+</body>
+</html>

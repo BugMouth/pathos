@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como usar o site</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+
+        <nav class="nav_margin">
+
+            <a class="nome_site" href="index.html">PATHOS</a>
+            <a class="nav_a"     href="index.html#tutoriais">Tutoriais</a>
+            <a class="nav_a"     href="index.html#contato">Contato</a>
+            <a class="nav_a"     href="index.html#sobre">Sobre</a>
+
+        </nav>
+    </header>
+    
+    <section class="tutorial_pagina">
+
+        <a href="index.html#tutoriais" class="tutorial_voltar" >&lt; Voltar aos tutoriais</a>
+
+        <h1 class="tutorial_titulo">Como usar este site</h1>
+        <p class="tutorial_intro">Vamos por partes, um passo de cada vez.</p>
+
+        <div class="passos">
+
+            <details class="passo" open>
+                <summary>
+                    <span class="passo_numero">1</span>
+                    Abrir o próximo passo
+                </summary>
+                <p>Toque no passo que deseja ver ou no botão "Próximo passo" e ele irá expandir o conteúdo.</p>
+                <img src="img/teste1.png"   alt="Cursor clicando para abrir o passo 1"                   class="passo_imagem passo_imagem_larga" width="1179" height="343">
+                <img src="img/u-site03.png" alt="Botão Próximo passo com um retangulo vermelho em volta" class="passo_imagem passo_imagem_larga" width="880" height="321">
+            </details>
+
+            <details class="passo">
+                <summary>
+                    <span class="passo_numero">2</span>
+                    Usar o menu
+                </summary>
+                <p>No topo da tela ficam os links. Toque em um para ir direto àquela parte da página.</p>
+                <img src="img/teste2.png" alt="Cursor sobre o link Tutoriais no menu do topo da página" class="passo_imagem" width="880" height="173">
+            </details>
+
+            <details class="passo">
+                <summary>
+                    <span class="passo_numero">3</span>
+                    Reconhecer um botão
+                </summary>
+                <p>Botões tem formato arredondado e cor de fundo normalmente, links são coloridos ou sublinhados e os cartões dos tutoriais tem setinha no canto.</p>
+                <p>Para sair de um tutorial, toque em "Voltar aos tutoriais", no alto da página. Tocar em "PATHOS" leva ao ínicio do site.</p>
+                <img src="img/hoverAntes.png"  alt="Botão COMEÇAR roxo com texto branco, sem o mouse por cima"      class="passo_imagem passo_imagem_larga" width="480" height="120">
+                <img src="img/u-site02.png"    alt="Botão Voltar aos tutoriais com um retangulo vermelho em volta"  class="passo_imagem passo_imagem_larga" width="880" height="390">
+
+                <a href="index.html" class="botao_concluir">Concluir tutorial</a>
+                
+            </details>
+
+        </div>
+
+        <button class="botao_proximo" id="botaoProximo">Próximo passo</button>
+
+    </section>
+
+</body>
+</html>
